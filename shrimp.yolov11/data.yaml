@@ -1,0 +1,13 @@
+train: /home/thinhbq/shrimp/shrimp.yolov11/train
+val: /home/thinhbq/shrimp/shrimp.yolov11/valid
+test: /home/thinhbq/shrimp/shrimp.yolov11/test
+
+nc: 2
+names: ['Infected-Shrimp', 'normal shrimp']
+
+roboflow:
+  workspace: huy-ff6bq
+  project: shrimp_detect-blfue
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/huy-ff6bq/shrimp_detect-blfue/dataset/3

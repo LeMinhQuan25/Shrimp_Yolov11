@@ -1,0 +1,13 @@
+train: /home/thinhbq/shrimp/shrimp_yolo11/train/images
+val: /home/thinhbq/shrimp/shrimp_yolo11/valid/images
+test: /home/thinhbq/shrimp/shrimp_yolo11/test/images
+
+nc: 2
+names: ['Infected-Shrimp', 'normal shrimp']
+
+roboflow:
+  workspace: huy-ff6bq
+  project: shrimp_detect_2-ysdip
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/huy-ff6bq/shrimp_detect_2-ysdip/dataset/3
